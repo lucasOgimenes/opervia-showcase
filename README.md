@@ -112,8 +112,8 @@ Site do primeiro cliente, que alimenta o CRM: [abralux-site.vercel.app](https://
 
 ## Código-fonte
 
-O Opervia é um produto comercial, por isso o código fica em repositório privado. **Para avaliação técnica em processos seletivos, libero acesso de leitura mediante pedido.** Contato: [seu e-mail] · [seu LinkedIn]
+O Opervia é um produto comercial, por isso o código fica em repositório privado. **Para avaliação técnica em processos seletivos, libero acesso de leitura mediante pedido.** Contato: lucas.gimenes200803@gmail.com 
 
 ---
 
-© 2026 [Seu nome completo]. Todos os direitos reservados. Veja [LICENSE](LICENSE).
+© 2026 Lucas Oliveira Gimenes. Todos os direitos reservados. Veja [LICENSE](LICENSE).
